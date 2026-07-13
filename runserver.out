@@ -1,0 +1,33 @@
+Watching for file changes with StatReloader
+[12/Jul/2026 19:46:11] "POST /predict/ HTTP/1.1" 200 38
+[12/Jul/2026 19:46:11] "POST /predict/ HTTP/1.1" 200 38
+Bad Request: /predict/
+[12/Jul/2026 19:46:11] "POST /predict/ HTTP/1.1" 400 57
+[12/Jul/2026 19:47:46] "GET / HTTP/1.1" 200 431291
+[12/Jul/2026 19:47:46] "GET /static/predictor/app.js HTTP/1.1" 200 1698
+[12/Jul/2026 19:47:46] "GET /static/predictor/app.css HTTP/1.1" 200 11457
+[12/Jul/2026 19:47:51] "GET / HTTP/1.1" 200 431291
+[12/Jul/2026 19:49:43] "GET / HTTP/1.1" 200 431291
+[12/Jul/2026 19:49:43] "GET /static/predictor/app.css HTTP/1.1" 304 0
+[12/Jul/2026 19:49:43] "GET /static/predictor/app.js HTTP/1.1" 304 0
+[12/Jul/2026 19:50:21] "GET / HTTP/1.1" 200 431291
+[12/Jul/2026 19:50:23] "POST /predict/ HTTP/1.1" 200 38
+[12/Jul/2026 19:50:23] "POST /predict/ HTTP/1.1" 200 38
+[12/Jul/2026 19:51:16] "GET / HTTP/1.1" 200 431291
+[12/Jul/2026 19:51:16] "GET /static/predictor/app.css HTTP/1.1" 304 0
+[12/Jul/2026 19:51:16] "GET /static/predictor/app.js HTTP/1.1" 304 0
+[12/Jul/2026 19:53:44] "GET / HTTP/1.1" 200 431291
+[12/Jul/2026 19:53:44] "GET /static/predictor/app.css HTTP/1.1" 304 0
+[12/Jul/2026 19:53:44] "GET /static/predictor/app.js HTTP/1.1" 304 0
+[12/Jul/2026 19:54:48] "GET / HTTP/1.1" 200 431291
+Bad Request: /predict/
+[12/Jul/2026 19:54:50] "POST /predict/ HTTP/1.1" 400 55
+[12/Jul/2026 19:55:38] "GET / HTTP/1.1" 200 431291
+[12/Jul/2026 19:55:38] "GET /static/predictor/app.css HTTP/1.1" 304 0
+[12/Jul/2026 19:55:38] "GET /static/predictor/app.js HTTP/1.1" 304 0
+[12/Jul/2026 19:56:51] "GET / HTTP/1.1" 200 431302
+Bad Request: /predict/
+[12/Jul/2026 19:56:53] "POST /predict/ HTTP/1.1" 400 55
+[12/Jul/2026 19:56:53] "POST /predict/ HTTP/1.1" 200 38
+[12/Jul/2026 19:57:40,107] - Broken pipe from ('127.0.0.1', 55273)
+[12/Jul/2026 19:57:40,109] - Broken pipe from ('127.0.0.1', 55274)
